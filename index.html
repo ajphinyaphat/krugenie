@@ -1,11 +1,302 @@
 <!DOCTYPE html>
-<html>
+<html lang="th">
 <head>
-  <title>KruGenie</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>KruGenie | Interactive Learning Adventure Platform</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: #f4f8ff;
+      color: #1f2a44;
+      line-height: 1.6;
+    }
+
+    header {
+      background: linear-gradient(135deg, #1746a2, #7b4dff);
+      color: white;
+      padding: 22px 8%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .logo {
+      font-size: 28px;
+      font-weight: bold;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin-left: 20px;
+      font-weight: bold;
+    }
+
+    .hero {
+      padding: 80px 8%;
+      display: grid;
+      grid-template-columns: 1.2fr 1fr;
+      gap: 40px;
+      align-items: center;
+      background: linear-gradient(180deg, #ffffff, #eaf2ff);
+    }
+
+    .hero h1 {
+      font-size: 48px;
+      color: #1746a2;
+      margin-bottom: 20px;
+    }
+
+    .hero p {
+      font-size: 20px;
+      margin-bottom: 30px;
+    }
+
+    .buttons a {
+      display: inline-block;
+      padding: 14px 24px;
+      border-radius: 30px;
+      text-decoration: none;
+      font-weight: bold;
+      margin-right: 12px;
+      margin-bottom: 12px;
+    }
+
+    .primary {
+      background: #f7c948;
+      color: #1f2a44;
+    }
+
+    .secondary {
+      background: #1746a2;
+      color: white;
+    }
+
+    .hero-card {
+      background: white;
+      border-radius: 24px;
+      padding: 30px;
+      box-shadow: 0 18px 40px rgba(23, 70, 162, 0.18);
+      text-align: center;
+    }
+
+    .hero-card .emoji {
+      font-size: 80px;
+      margin-bottom: 20px;
+    }
+
+    section {
+      padding: 70px 8%;
+    }
+
+    .section-title {
+      text-align: center;
+      font-size: 34px;
+      color: #1746a2;
+      margin-bottom: 40px;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+
+    .card {
+      background: white;
+      border-radius: 22px;
+      padding: 28px;
+      box-shadow: 0 12px 30px rgba(0,0,0,0.08);
+    }
+
+    .card h3 {
+      color: #1746a2;
+      margin-bottom: 12px;
+      font-size: 22px;
+    }
+
+    .mission {
+      background: #fff8df;
+    }
+
+    .mission-map {
+      background: white;
+      padding: 30px;
+      border-radius: 24px;
+      text-align: center;
+      font-size: 22px;
+      box-shadow: 0 12px 30px rgba(0,0,0,0.08);
+    }
+
+    .pricing {
+      background: #eef4ff;
+    }
+
+    .price {
+      font-size: 34px;
+      font-weight: bold;
+      color: #7b4dff;
+      margin: 16px 0;
+    }
+
+    .line-box {
+      background: linear-gradient(135deg, #06c755, #00a344);
+      color: white;
+      border-radius: 26px;
+      padding: 40px;
+      text-align: center;
+    }
+
+    .line-box a {
+      display: inline-block;
+      margin-top: 20px;
+      background: white;
+      color: #06a344;
+      padding: 14px 28px;
+      border-radius: 30px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    footer {
+      background: #1746a2;
+      color: white;
+      text-align: center;
+      padding: 30px;
+    }
+
+    @media (max-width: 800px) {
+      header {
+        flex-direction: column;
+        gap: 12px;
+      }
+
+      .hero {
+        grid-template-columns: 1fr;
+        padding: 50px 6%;
+      }
+
+      .hero h1 {
+        font-size: 34px;
+      }
+
+      .grid {
+        grid-template-columns: 1fr;
+      }
+
+      nav a {
+        margin: 0 8px;
+      }
+    }
+  </style>
 </head>
+
 <body>
-  <h1>🎓 KruGenie</h1>
-  <h2>Interactive Learning Adventure Platform</h2>
-  <p>เว็บไซต์กำลังอยู่ระหว่างพัฒนา</p>
+
+  <header>
+    <div class="logo">🧞 KruGenie</div>
+    <nav>
+      <a href="#features">จุดเด่น</a>
+      <a href="#pricing">แพ็กเกจ</a>
+      <a href="#line">LINE OA</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div>
+      <h1>เปลี่ยนบทเรียนให้เป็นการผจญภัย</h1>
+      <p>
+        KruGenie คือแพลตฟอร์ม Interactive Learning สำหรับครูไทย  
+        ช่วยให้เด็กสนุกกับการเรียน และช่วยให้ครูสอนง่ายขึ้น
+      </p>
+
+      <div class="buttons">
+        <a class="primary" href="#pricing">เริ่มทดลองใช้ฟรี</a>
+        <a class="secondary" href="#features">ดูจุดเด่น</a>
+      </div>
+    </div>
+
+    <div class="hero-card">
+      <div class="emoji">🏰✨</div>
+      <h2>Interactive Learning Adventure</h2>
+      <p>ภารกิจ · ด่าน · พลังเวท · Badge · Teacher Mode</p>
+    </div>
+  </section>
+
+  <section id="features">
+    <h2 class="section-title">จุดเด่นของ KruGenie</h2>
+
+    <div class="grid">
+      <div class="card">
+        <h3>🎮 Interactive Learning</h3>
+        <p>เด็กเรียนผ่านภารกิจ เกมการเรียนรู้ และกิจกรรมโต้ตอบในห้องเรียน</p>
+      </div>
+
+      <div class="card">
+        <h3>🗺️ Mission Map</h3>
+        <p>แต่ละบทเรียนมีเส้นทางการผจญภัย เด็กเห็นเป้าหมายและอยากเรียนต่อ</p>
+      </div>
+
+      <div class="card">
+        <h3>👩‍🏫 Teacher Mode</h3>
+        <p>ครูดูจุดประสงค์ เวลา วิธีใช้ และเทคนิคการสอนได้ในหน้าเดียว</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="mission">
+    <h2 class="section-title">ตัวอย่างบทเรียน</h2>
+
+    <div class="mission-map">
+      <p>🏰 ป.3 บทที่ 1 อาณาจักรตัวเลขมหัศจรรย์</p>
+      <p>🚪 → 🏰 → 🔍 → 🌉 → 💎 → ✨ → 👑</p>
+      <p>ผ่านภารกิจเพื่อสะสมพลังเวทและพิชิต Boss Battle</p>
+    </div>
+  </section>
+
+  <section id="pricing" class="pricing">
+    <h2 class="section-title">แพ็กเกจสมาชิก</h2>
+
+    <div class="grid">
+      <div class="card">
+        <h3>Free Trial</h3>
+        <div class="price">ฟรี</div>
+        <p>ทดลองใช้บทเรียนตัวอย่าง และดูระบบ KruGenie เบื้องต้น</p>
+      </div>
+
+      <div class="card">
+        <h3>Teacher Monthly</h3>
+        <div class="price">199 บาท/เดือน</div>
+        <p>เหมาะสำหรับครูที่ต้องการใช้บทเรียน Interactive ในห้องเรียน</p>
+      </div>
+
+      <div class="card">
+        <h3>Buy Once</h3>
+        <div class="price">ซื้อขาดรายบท</div>
+        <p>เหมาะสำหรับครูที่ต้องการซื้อบทเรียนเป็นชุดและใช้ระยะยาว</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="line">
+    <div class="line-box">
+      <h2>สนใจทดลองใช้ KruGenie?</h2>
+      <p>ติดต่อผ่าน LINE OA เพื่อรับข่าวสาร ทดลองใช้ และแจ้งเปิดระบบสมาชิก</p>
+      <a href="#" target="_blank">เพิ่มเพื่อน LINE OA</a>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2026 KruGenie. Interactive Learning Adventure Platform.</p>
+  </footer>
+
 </body>
 </html>
